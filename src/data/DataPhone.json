@@ -1,0 +1,73 @@
+[
+  {
+    "id": 1,
+    "brand": "iPhone",
+    "img": "",
+    "model": "iPhone 16e",
+    "colors": ["Black", "White"],
+    "variants": [
+      { "storage": "128GB", "price_usd": 599 },
+      { "storage": "256GB", "price_usd": 669 },
+      { "storage": "512GB", "price_usd": 739 }
+    ]
+  },
+  {
+    "id": 2,
+    "brand": "iPhone",
+    "img": "",
+    "model": "iPhone 16",
+    "colors": ["Black", "White", "Pink", "Teal", "Ultramarine"],
+    "variants": [
+      { "storage": "128GB", "price_usd": 699 },
+      { "storage": "256GB", "price_usd": 779 },
+      { "storage": "512GB", "price_usd": 859 }
+    ]
+  },
+  {
+    "id": 3,
+    "brand": "iPhone",
+    "img": "",
+    "model": "iPhone 16 Plus",
+    "colors": ["Black", "White", "Pink", "Teal", "Ultramarine"],
+    "variants": [
+      { "storage": "128GB", "price_usd": 959 },
+      { "storage": "256GB", "price_usd": 1069 },
+      { "storage": "512GB", "price_usd": 1299 }
+    ]
+  },
+  {
+    "id": 4,
+    "brand": "iPhone",
+    "img": "",
+    "model": "iPhone 16 Pro",
+    "colors": [
+      "Black Titanium",
+      "White Titanium",
+      "Natural Titanium",
+      "Desert Titanium"
+    ],
+    "variants": [
+      { "storage": "128GB", "price_usd": 1069 },
+      { "storage": "256GB", "price_usd": 1199 },
+      { "storage": "512GB", "price_usd": 1439 },
+      { "storage": "1TB", "price_usd": null }
+    ]
+  },
+  {
+    "id": 5,
+    "brand": "iPhone",
+    "img": "",
+    "model": "iPhone 16 Pro Max",
+    "colors": [
+      "Black Titanium",
+      "White Titanium",
+      "Natural Titanium",
+      "Desert Titanium"
+    ],
+    "variants": [
+      { "storage": "256GB", "price_usd": 1499 },
+      { "storage": "512GB", "price_usd": 1889 },
+      { "storage": "1TB", "price_usd": 2179 }
+    ]
+  }
+]
